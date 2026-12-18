@@ -1,24 +1,22 @@
 {
- "updated": "2026-11-01 23:46 UTC",
+ "updated": "2026-12-18 12:03 UTC",
  "market": {
-  "risk": "QUIET",
-  "note": "BTC is compressed. Low opportunity; a move usually follows the quiet, so be ready rather than early. Coin-specific action right now in BNB (residual vol in its own top 30%) — those are the only names not just tracking BTC. Intraday viable: BTC (4h), ETH (4h), SOL (1h), BNB (4h), XRP (4h), DOGE (4h).",
+  "risk": "RISK-OFF",
+  "note": "BTC is in a genuine high-vol regime (73th pctile, 6.9x costs). Cut size — the whole complex moves together. No coin is doing anything independent of BTC right now. Intraday viable: BTC (1h), ETH (1h), SOL (1h), BNB (4h), XRP (1h), DOGE (1h).",
   "n": 6,
   "intraday": [
-   "BTC (4h)",
-   "ETH (4h)",
+   "BTC (1h)",
+   "ETH (1h)",
    "SOL (1h)",
    "BNB (4h)",
-   "XRP (4h)",
-   "DOGE (4h)"
+   "XRP (1h)",
+   "DOGE (1h)"
   ],
   "factor": "BTC",
-  "factor_regime": "CALM",
-  "factor_move": 1.7425338968010553,
-  "factor_horizon": "24h",
-  "coin_specific": [
-   "BNB"
-  ],
+  "factor_regime": "STORM",
+  "factor_move": 1.1777922342471685,
+  "factor_horizon": "4h",
+  "coin_specific": [],
   "tradeable": [
    "BTC",
    "ETH",
@@ -27,71 +25,71 @@
    "XRP",
    "DOGE"
   ],
-  "avg_move": 1.6151207137102803
+  "avg_move": 1.1948802719562346
  },
  "track": "no track record yet",
  "coins": [
   {
    "coin": "BTC",
-   "price": 78314.0,
-   "chg": 1.019,
-   "plain": "BTC is up 1.0% today. It's quiet right now — small moves, not much happening. Over the next 24h expect roughly a ±1.74% swing. That's about 10.3x the cost of getting in and out. Right now buyers are pushing harder.\n👉 Calm before a possible move. Patience beats forcing a trade.",
+   "price": 44530.79,
+   "chg": -2.622,
+   "plain": "BTC is down 2.6% today. It's a wild/high-risk day — big swings likely. Over the next 4h expect roughly a ±1.18% swing. That's about 6.9x the cost of getting in and out. Right now buyers are pushing harder.\n👉 If you just hold, expect a bumpy ride; don't panic on a spike, and avoid big new bets into the chaos.",
    "vol": {
-    "move": 1.742534,
-    "lo": 76955.01128,
-    "hi": 79684.226871,
-    "horizon": "24h",
-    "intraday": "4h",
-    "regime": "CALM",
-    "pctile": 14.176511,
+    "move": 1.177792,
+    "lo": 44010.364775,
+    "hi": 45059.372721,
+    "horizon": "4h",
+    "intraday": "1h",
+    "regime": "STORM",
+    "pctile": 73.384295,
     "anchored": true,
-    "expansion": "CONTRACTING",
+    "expansion": "STEADY",
     "conf": "HIGH",
-    "r2": 0.312968,
+    "r2": 0.402616,
     "r2_kind": "walk-forward OOS",
-    "season_now": 0.582641,
-    "season_peak_h": 14,
-    "season_trough_h": 6,
-    "season_ratio": 2.385859,
+    "season_now": 1.228899,
+    "season_peak_h": 23,
+    "season_trough_h": 5,
+    "season_ratio": 2.077113,
     "costs": [
      {
       "label": "30m",
-      "move": 0.197738,
-      "ratio": 1.163166,
+      "move": 0.336967,
+      "ratio": 1.982161,
       "state": "DEAD"
      },
      {
       "label": "1h",
-      "move": 0.289191,
-      "ratio": 1.701126,
-      "state": "DEAD"
-     },
-     {
-      "label": "4h",
-      "move": 0.59728,
-      "ratio": 3.513412,
+      "move": 0.517077,
+      "ratio": 3.041627,
       "state": "THIN"
      },
      {
+      "label": "4h",
+      "move": 1.177792,
+      "ratio": 6.92819,
+      "state": "OK"
+     },
+     {
       "label": "24h",
-      "move": 1.742534,
-      "ratio": 10.250199,
+      "move": 2.85711,
+      "ratio": 16.806528,
       "state": "OK"
      }
     ]
    },
    "flow": {
     "1h": {
-     "pct": 30.516858,
-     "pctile": 94.502315
+     "pct": -7.588692,
+     "pctile": 28.518519
     },
     "4h": {
-     "pct": 9.365227,
-     "pctile": 71.990741
+     "pct": -12.006034,
+     "pctile": 10.810185
     },
     "24h": {
-     "pct": 3.74692,
-     "pctile": 57.534722
+     "pct": 1.3722,
+     "pctile": 62.037037
     }
    },
    "flow_meta": {
@@ -99,110 +97,110 @@
     "days": 69.4
    },
    "tape": {
-    "pct": 30.860757,
-    "window_s": 174.933326,
+    "pct": 40.969409,
+    "window_s": 67.330465,
     "venues": 3,
-    "divergent": false
+    "divergent": true
    },
    "vpin": {
-    "v": 0.153001,
-    "pctile": 45.164319
+    "v": 0.151309,
+    "pctile": 68.337731
    },
    "factor": null,
    "deriv": {
-    "funding": 0.0001,
+    "funding": 6.2e-05,
     "fund_flag": "neutral",
-    "oi": -1.543925,
-    "top_ls": 1.6758,
-    "taker_ls": 0.9218
+    "oi": -0.260083,
+    "top_ls": 2.1643,
+    "taker_ls": 0.9443
    },
    "liq": null,
    "vp": {
-    "poc": 79995.24,
-    "val": 78075.94,
-    "vah": 81575.85,
-    "hvn_above": 79769.44,
-    "hvn_below": 78075.94,
+    "poc": 45189.39,
+    "val": 43692.24,
+    "vah": 46936.07,
+    "hvn_above": 44690.34,
+    "hvn_below": 44440.82,
     "window_h": 168,
     "note": "high-volume nodes = where price spent time, not where it must turn"
    },
    "playbook": {
-    "headline": "😴 Compressed — 24h window clears costs (10.3x) but vol is contracting. Patience beats forcing it.",
+    "headline": "⚡ High-risk — 4h ±1.18% (6.9x costs). Size DOWN, widen stops, or stay out.",
     "context": [
-     "top traders net long (1.68)",
+     "top traders net long (2.16)",
      "funding neutral",
-     "1h aggressor lean at 95th pctile of its 30d range"
+     "1h aggressor lean at 29th pctile of its 30d range"
     ],
     "timing": [
-     "this hour runs 0.58x the coin's average variance (quieter than normal)",
-     "busiest 14:00 UTC, deadest 06:00 UTC (2.39x spread)"
+     "this hour runs 1.23x the coin's average variance (busier than normal)",
+     "busiest 23:00 UTC, deadest 05:00 UTC (2.08x spread)"
     ],
     "risks": [],
     "cost_state": "OK"
    },
-   "verdict": "😴 Compressed — 24h ±1.74% clears costs (10.3x) but vol is contracting. Await expansion."
+   "verdict": "⚡ High-risk regime — 4h ±1.18% (6.9x costs). Size DOWN, wider stops, or stay out."
   },
   {
    "coin": "ETH",
-   "price": 2274.78,
-   "chg": 0.891,
-   "plain": "ETH is up 0.9% today. It's quiet right now — small moves, not much happening. Over the next 24h expect roughly a ±2.39% swing. That's about 14.1x the cost of getting in and out. Right now buyers are pushing harder. Note: about 79% of ETH's moves are just BTC repeating.\n👉 Calm before a possible move. Patience beats forcing a trade.",
+   "price": 1439.4,
+   "chg": 0.384,
+   "plain": "ETH is up 0.4% today. It's a wild/high-risk day — big swings likely. Over the next 4h expect roughly a ±1.38% swing. That's about 8.1x the cost of getting in and out. Right now buyers are pushing harder. Note: about 80% of ETH's moves are just BTC repeating.\n👉 If you just hold, expect a bumpy ride; don't panic on a spike, and avoid big new bets into the chaos.",
    "vol": {
-    "move": 2.391973,
-    "lo": 2220.798683,
-    "hi": 2329.622776,
-    "horizon": "24h",
-    "intraday": "4h",
-    "regime": "CALM",
-    "pctile": 10.771369,
+    "move": 1.383261,
+    "lo": 1419.369989,
+    "hi": 1459.185382,
+    "horizon": "4h",
+    "intraday": "1h",
+    "regime": "STORM",
+    "pctile": 80.055594,
     "anchored": true,
-    "expansion": "CONTRACTING",
+    "expansion": "STEADY",
     "conf": "MED",
-    "r2": 0.233629,
+    "r2": 0.266787,
     "r2_kind": "walk-forward OOS",
-    "season_now": 0.623034,
-    "season_peak_h": 13,
-    "season_trough_h": 6,
-    "season_ratio": 2.29433,
+    "season_now": 1.160779,
+    "season_peak_h": 15,
+    "season_trough_h": 4,
+    "season_ratio": 2.121027,
     "costs": [
      {
       "label": "30m",
-      "move": 0.261324,
-      "ratio": 1.537201,
+      "move": 0.387162,
+      "ratio": 2.277424,
       "state": "DEAD"
      },
      {
       "label": "1h",
-      "move": 0.385341,
-      "ratio": 2.26671,
-      "state": "DEAD"
-     },
-     {
-      "label": "4h",
-      "move": 0.827419,
-      "ratio": 4.867169,
+      "move": 0.60031,
+      "ratio": 3.531234,
       "state": "THIN"
      },
      {
+      "label": "4h",
+      "move": 1.383261,
+      "ratio": 8.136829,
+      "state": "OK"
+     },
+     {
       "label": "24h",
-      "move": 2.391973,
-      "ratio": 14.070429,
+      "move": 3.48995,
+      "ratio": 20.529121,
       "state": "OK"
      }
     ]
    },
    "flow": {
     "1h": {
-     "pct": 14.733439,
-     "pctile": 77.685185
+     "pct": 10.8009,
+     "pctile": 84.131944
     },
     "4h": {
-     "pct": 6.967915,
-     "pctile": 69.039352
+     "pct": 3.106065,
+     "pctile": 70.185185
     },
     "24h": {
-     "pct": 3.734651,
-     "pctile": 64.814815
+     "pct": 1.884258,
+     "pctile": 79.918981
     }
    },
    "flow_meta": {
@@ -210,115 +208,115 @@
     "days": 69.4
    },
    "tape": {
-    "pct": 52.446128,
-    "window_s": 42.735371,
+    "pct": 50.888524,
+    "window_s": 139.746212,
     "venues": 3,
     "divergent": true
    },
    "vpin": {
-    "v": 0.189026,
-    "pctile": 85.314364
+    "v": 0.100776,
+    "pctile": 17.179487
    },
    "factor": {
-    "beta": 1.243311,
-    "r2": 0.789018,
-    "idio": 0.210983,
+    "beta": 0.933197,
+    "r2": 0.797699,
+    "idio": 0.202303,
     "specific": false
    },
    "deriv": {
-    "funding": 1e-05,
+    "funding": 3.2e-05,
     "fund_flag": "neutral",
-    "oi": 0.166117,
-    "top_ls": 1.527,
-    "taker_ls": 0.8776
+    "oi": 3.430153,
+    "top_ls": 2.0111,
+    "taker_ls": 1.2133
    },
    "liq": null,
    "vp": {
-    "poc": 2324.13,
-    "val": 2250.19,
-    "vah": 2371.98,
-    "hvn_above": 2311.09,
-    "hvn_below": 2254.54,
+    "poc": 1473.86,
+    "val": 1392.27,
+    "vah": 1494.26,
+    "hvn_above": 1441.22,
+    "hvn_below": 1437.14,
     "window_h": 168,
     "note": "high-volume nodes = where price spent time, not where it must turn"
    },
    "playbook": {
-    "headline": "😴 Compressed — 24h window clears costs (14.1x) but vol is contracting. Patience beats forcing it.",
+    "headline": "⚡ High-risk — 4h ±1.38% (8.1x costs). Size DOWN, widen stops, or stay out.",
     "context": [
-     "top traders net long (1.53)",
+     "top traders net long (2.01)",
      "funding neutral",
-     "1h aggressor lean at 78th pctile of its 30d range"
+     "1h aggressor lean at 84th pctile of its 30d range"
     ],
     "timing": [
-     "this hour runs 0.62x the coin's average variance (quieter than normal)",
-     "busiest 13:00 UTC, deadest 06:00 UTC (2.29x spread)"
+     "this hour runs 1.16x the coin's average variance (busier than normal)",
+     "busiest 15:00 UTC, deadest 04:00 UTC (2.12x spread)"
     ],
     "risks": [],
     "cost_state": "OK"
    },
-   "verdict": "😴 Compressed — 24h ±2.39% clears costs (14.1x) but vol is contracting. Await expansion.\n🔁 79% of its moves are just BTC (beta 1.24); 21% is its own — trading it instead of BTC adds fees, not information."
+   "verdict": "⚡ High-risk regime — 4h ±1.38% (8.1x costs). Size DOWN, wider stops, or stay out.\n🔁 80% of its moves are just BTC (beta 0.93); 20% is its own — trading it instead of BTC adds fees, not information."
   },
   {
    "coin": "SOL",
-   "price": 94.51,
-   "chg": -0.943,
-   "plain": "SOL is down 0.9% today. It's quiet right now — small moves, not much happening. Over the next 4h expect roughly a ±1.08% swing. That's about 6.4x the cost of getting in and out. Right now sellers are pushing harder. Note: about 75% of SOL's moves are just BTC repeating.\n👉 Calm before a possible move. Patience beats forcing a trade.",
+   "price": 55.34,
+   "chg": -3.099,
+   "plain": "SOL is down 3.1% today. It's a wild/high-risk day — big swings likely. Over the next 4h expect roughly a ±1.22% swing. That's about 7.2x the cost of getting in and out. Right now buyers are pushing harder. Note: about 74% of SOL's moves are just BTC repeating.\n👉 If you just hold, expect a bumpy ride; don't panic on a spike, and avoid big new bets into the chaos.",
    "vol": {
-    "move": 1.081925,
-    "lo": 93.502877,
-    "hi": 95.548188,
+    "move": 1.219673,
+    "lo": 54.649375,
+    "hi": 55.998854,
     "horizon": "4h",
     "intraday": "1h",
-    "regime": "CALM",
-    "pctile": 9.451008,
+    "regime": "STORM",
+    "pctile": 76.025017,
     "anchored": true,
-    "expansion": "CONTRACTING",
-    "conf": "HIGH",
-    "r2": 0.332531,
+    "expansion": "STEADY",
+    "conf": "MED",
+    "r2": 0.267576,
     "r2_kind": "walk-forward OOS",
-    "season_now": 0.636918,
-    "season_peak_h": 14,
-    "season_trough_h": 6,
-    "season_ratio": 2.084156,
+    "season_now": 0.904465,
+    "season_peak_h": 22,
+    "season_trough_h": 9,
+    "season_ratio": 2.087113,
     "costs": [
      {
       "label": "30m",
-      "move": 0.354583,
-      "ratio": 2.085782,
+      "move": 0.345658,
+      "ratio": 2.033285,
       "state": "DEAD"
      },
      {
       "label": "1h",
-      "move": 0.518875,
-      "ratio": 3.052205,
+      "move": 0.536765,
+      "ratio": 3.15744,
       "state": "THIN"
      },
      {
       "label": "4h",
-      "move": 1.081925,
-      "ratio": 6.364265,
+      "move": 1.219673,
+      "ratio": 7.174546,
       "state": "OK"
      },
      {
       "label": "24h",
-      "move": 2.917539,
-      "ratio": 17.161992,
+      "move": 3.450585,
+      "ratio": 20.297557,
       "state": "OK"
      }
     ]
    },
    "flow": {
     "1h": {
-     "pct": 44.59935,
-     "pctile": 99.756944
+     "pct": 19.852711,
+     "pctile": 87.12963
     },
     "4h": {
-     "pct": 19.4813,
-     "pctile": 96.018519
+     "pct": 7.328053,
+     "pctile": 68.101852
     },
     "24h": {
-     "pct": -0.489886,
-     "pctile": 45.717593
+     "pct": 10.17229,
+     "pctile": 88.981481
     }
    },
    "flow_meta": {
@@ -326,115 +324,115 @@
     "days": 69.4
    },
    "tape": {
-    "pct": -15.89303,
-    "window_s": 360.682,
+    "pct": 36.314,
+    "window_s": 353.887323,
     "venues": 3,
     "divergent": true
    },
    "vpin": {
-    "v": 0.135685,
-    "pctile": 51.590271
+    "v": 0.116627,
+    "pctile": 20.598749
    },
    "factor": {
-    "beta": 1.43168,
-    "r2": 0.749218,
-    "idio": 0.250783,
+    "beta": 0.901857,
+    "r2": 0.73841,
+    "idio": 0.261592,
     "specific": false
    },
    "deriv": {
-    "funding": 0.0001,
+    "funding": 1.3e-05,
     "fund_flag": "neutral",
-    "oi": 3.137927,
-    "top_ls": 2.3594,
-    "taker_ls": 0.8093
+    "oi": 1.443408,
+    "top_ls": 2.0204,
+    "taker_ls": 1.0902
    },
    "liq": null,
    "vp": {
-    "poc": 101.2,
-    "val": 96.3685,
-    "vah": 103.73,
-    "hvn_above": 95.4477,
+    "poc": 57.7342,
+    "val": 55.553,
+    "vah": 58.0786,
+    "hvn_above": 55.3234,
     "hvn_below": null,
     "window_h": 168,
     "note": "high-volume nodes = where price spent time, not where it must turn"
    },
    "playbook": {
-    "headline": "😴 Compressed — 4h window clears costs (6.4x) but vol is contracting. Patience beats forcing it.",
+    "headline": "⚡ High-risk — 4h ±1.22% (7.2x costs). Size DOWN, widen stops, or stay out.",
     "context": [
-     "top traders net long (2.36)",
+     "top traders net long (2.02)",
      "funding neutral",
-     "1h aggressor lean at 100th pctile of its 30d range"
+     "1h aggressor lean at 87th pctile of its 30d range"
     ],
     "timing": [
-     "this hour runs 0.64x the coin's average variance (quieter than normal)",
-     "busiest 14:00 UTC, deadest 06:00 UTC (2.08x spread)"
+     "this hour runs 0.90x the coin's average variance (quieter than normal)",
+     "busiest 22:00 UTC, deadest 09:00 UTC (2.09x spread)"
     ],
     "risks": [],
     "cost_state": "OK"
    },
-   "verdict": "😴 Compressed — 4h ±1.08% clears costs (6.4x) but vol is contracting. Await expansion.\n🔁 75% of its moves are just BTC (beta 1.43); 25% is its own — trading it instead of BTC adds fees, not information."
+   "verdict": "⚡ High-risk regime — 4h ±1.22% (7.2x costs). Size DOWN, wider stops, or stay out.\n🔁 74% of its moves are just BTC (beta 0.90); 26% is its own — trading it instead of BTC adds fees, not information."
   },
   {
    "coin": "BNB",
-   "price": 712.26,
-   "chg": 1.268,
-   "plain": "BNB is up 1.3% today. It's a normal day for movement. Over the next 24h expect roughly a ±2.58% swing. That's about 15.2x the cost of getting in and out. Right now buyers are pushing harder. Unusually, BNB is moving on its own news today, not just following BTC.\n👉 Normal conditions. Nothing urgent for a long-term holder.",
+   "price": 434.3,
+   "chg": -0.527,
+   "plain": "BNB is down 0.5% today. It's a wild/high-risk day — big swings likely. Over the next 4h expect roughly a ±0.99% swing. That's about 5.8x the cost of getting in and out. Right now buyers are pushing harder. Note: about 82% of BNB's moves are just BTC repeating.\n👉 If you just hold, expect a bumpy ride; don't panic on a spike, and avoid big new bets into the chaos.",
    "vol": {
-    "move": 2.581177,
-    "lo": 694.11055,
-    "hi": 730.884018,
-    "horizon": "24h",
+    "move": 0.988256,
+    "lo": 429.831109,
+    "hi": 438.411288,
+    "horizon": "4h",
     "intraday": "4h",
-    "regime": "NORMAL",
-    "pctile": 51.355108,
+    "regime": "STORM",
+    "pctile": 71.855455,
     "anchored": true,
     "expansion": "STEADY",
-    "conf": "HIGH",
-    "r2": 0.307111,
+    "conf": "MED",
+    "r2": 0.264324,
     "r2_kind": "walk-forward OOS",
-    "season_now": 0.674863,
-    "season_peak_h": 14,
-    "season_trough_h": 6,
-    "season_ratio": 1.810675,
+    "season_now": 0.951542,
+    "season_peak_h": 22,
+    "season_trough_h": 4,
+    "season_ratio": 2.660758,
     "costs": [
      {
       "label": "30m",
-      "move": 0.213592,
-      "ratio": 1.256426,
+      "move": 0.286392,
+      "ratio": 1.684657,
       "state": "DEAD"
      },
      {
       "label": "1h",
-      "move": 0.311922,
-      "ratio": 1.834834,
+      "move": 0.444066,
+      "ratio": 2.61215,
       "state": "DEAD"
      },
      {
       "label": "4h",
-      "move": 0.66352,
-      "ratio": 3.903057,
-      "state": "THIN"
+      "move": 0.988256,
+      "ratio": 5.813271,
+      "state": "OK"
      },
      {
       "label": "24h",
-      "move": 2.581177,
-      "ratio": 15.183395,
+      "move": 2.559462,
+      "ratio": 15.05566,
       "state": "OK"
      }
     ]
    },
    "flow": {
     "1h": {
-     "pct": 32.82896,
-     "pctile": 96.365741
+     "pct": 14.798998,
+     "pctile": 80.717593
     },
     "4h": {
-     "pct": 18.657629,
-     "pctile": 95.9375
+     "pct": -6.207679,
+     "pctile": 32.650463
     },
     "24h": {
-     "pct": -2.140213,
-     "pctile": 74.456019
+     "pct": -1.168968,
+     "pctile": 48.4375
     }
    },
    "flow_meta": {
@@ -442,115 +440,115 @@
     "days": 69.4
    },
    "tape": {
-    "pct": 53.333699,
-    "window_s": 583.891545,
+    "pct": 13.699344,
+    "window_s": 231.817,
     "venues": 3,
-    "divergent": false
+    "divergent": true
    },
    "vpin": {
-    "v": 0.158744,
-    "pctile": 33.784393
+    "v": 0.157631,
+    "pctile": 19.788918
    },
    "factor": {
-    "beta": 1.019657,
-    "r2": 0.604688,
-    "idio": 0.395313,
-    "specific": true
+    "beta": 0.821213,
+    "r2": 0.815258,
+    "idio": 0.184744,
+    "specific": false
    },
    "deriv": {
-    "funding": 6.9e-05,
+    "funding": 1.9e-05,
     "fund_flag": "neutral",
-    "oi": -1.044366,
-    "top_ls": 1.1158,
-    "taker_ls": 0.6542
+    "oi": -0.687298,
+    "top_ls": 1.0454,
+    "taker_ls": 1.0694
    },
    "liq": null,
    "vp": {
-    "poc": 703.84,
-    "val": 682.47,
-    "vah": 743.29,
-    "hvn_above": 740.01,
-    "hvn_below": 707.13,
+    "poc": 433.23,
+    "val": 425.33,
+    "vah": 447.27,
+    "hvn_above": 434.1,
+    "hvn_below": 433.23,
     "window_h": 168,
     "note": "high-volume nodes = where price spent time, not where it must turn"
    },
    "playbook": {
-    "headline": "🟡 Tradeable — best horizon 24h ±2.58% (15.2x the round trip).",
+    "headline": "⚡ High-risk — 4h ±0.99% (5.8x costs). Size DOWN, widen stops, or stay out.",
     "context": [
-     "top traders balanced (1.12)",
+     "top traders balanced (1.05)",
      "funding neutral",
-     "1h aggressor lean at 96th pctile of its 30d range"
+     "1h aggressor lean at 81th pctile of its 30d range"
     ],
     "timing": [
-     "this hour runs 0.67x the coin's average variance (quieter than normal)",
-     "busiest 14:00 UTC, deadest 06:00 UTC (1.81x spread)"
+     "this hour runs 0.95x the coin's average variance (quieter than normal)",
+     "busiest 22:00 UTC, deadest 04:00 UTC (2.66x spread)"
     ],
     "risks": [],
     "cost_state": "OK"
    },
-   "verdict": "🟡 Tradeable — 24h ±2.58% (15.2x the round trip)."
+   "verdict": "⚡ High-risk regime — 4h ±0.99% (5.8x costs). Size DOWN, wider stops, or stay out.\n🔁 82% of its moves are just BTC (beta 0.82); 18% is its own — trading it instead of BTC adds fees, not information."
   },
   {
    "coin": "XRP",
-   "price": 1.252,
-   "chg": -0.008,
-   "plain": "XRP is down 0.0% today. It's quiet right now — small moves, not much happening. Over the next 4h expect roughly a ±0.89% swing. That's about 5.2x the cost of getting in and out. Right now sellers are pushing harder. Note: about 74% of XRP's moves are just BTC repeating.\n👉 Calm before a possible move. Patience beats forcing a trade.",
+   "price": 0.7609,
+   "chg": -0.821,
+   "plain": "XRP is down 0.8% today. It's a wild/high-risk day — big swings likely. Over the next 4h expect roughly a ±1.17% swing. That's about 6.9x the cost of getting in and out. Buyers and sellers are fairly balanced. Note: about 71% of XRP's moves are just BTC repeating.\n👉 If you just hold, expect a bumpy ride; don't panic on a spike, and avoid big new bets into the chaos.",
    "vol": {
-    "move": 0.88605,
-    "lo": 1.240956,
-    "hi": 1.263143,
+    "move": 1.171828,
+    "lo": 0.752134,
+    "hi": 0.76997,
     "horizon": "4h",
-    "intraday": "4h",
-    "regime": "CALM",
-    "pctile": 6.879778,
+    "intraday": "1h",
+    "regime": "STORM",
+    "pctile": 75.886032,
     "anchored": true,
-    "expansion": "CONTRACTING",
+    "expansion": "STEADY",
     "conf": "MED",
-    "r2": 0.289199,
+    "r2": 0.295295,
     "r2_kind": "walk-forward OOS",
-    "season_now": 0.599752,
-    "season_peak_h": 14,
-    "season_trough_h": 6,
-    "season_ratio": 2.239465,
+    "season_now": 1.009037,
+    "season_peak_h": 23,
+    "season_trough_h": 4,
+    "season_ratio": 2.353052,
     "costs": [
      {
       "label": "30m",
-      "move": 0.275831,
-      "ratio": 1.622534,
+      "move": 0.339239,
+      "ratio": 1.995522,
       "state": "DEAD"
      },
      {
       "label": "1h",
-      "move": 0.409416,
-      "ratio": 2.408328,
-      "state": "DEAD"
+      "move": 0.520895,
+      "ratio": 3.064086,
+      "state": "THIN"
      },
      {
       "label": "4h",
-      "move": 0.88605,
-      "ratio": 5.212059,
+      "move": 1.171828,
+      "ratio": 6.893105,
       "state": "OK"
      },
      {
       "label": "24h",
-      "move": 2.563288,
-      "ratio": 15.078165,
+      "move": 3.21776,
+      "ratio": 18.927998,
       "state": "OK"
      }
     ]
    },
    "flow": {
     "1h": {
-     "pct": -48.058826,
-     "pctile": 0.289352
+     "pct": 1.655099,
+     "pctile": 65.590278
     },
     "4h": {
-     "pct": -38.56782,
-     "pctile": 0.092593
+     "pct": 6.578298,
+     "pctile": 89.988426
     },
     "24h": {
-     "pct": -20.326589,
-     "pctile": 0.011574
+     "pct": -4.186068,
+     "pctile": 37.118056
     }
    },
    "flow_meta": {
@@ -558,115 +556,115 @@
     "days": 69.4
    },
    "tape": {
-    "pct": -28.316462,
-    "window_s": 557.264,
+    "pct": 2.681432,
+    "window_s": 1516.151475,
     "venues": 3,
-    "divergent": false
+    "divergent": true
    },
    "vpin": {
-    "v": 0.194575,
-    "pctile": 97.245179
+    "v": 0.12132,
+    "pctile": 45.97268
    },
    "factor": {
-    "beta": 1.365491,
-    "r2": 0.73755,
-    "idio": 0.262451,
+    "beta": 0.789202,
+    "r2": 0.712114,
+    "idio": 0.287888,
     "specific": false
    },
    "deriv": {
     "funding": 0.0001,
     "fund_flag": "neutral",
-    "oi": 1.722238,
-    "top_ls": 2.485,
-    "taker_ls": 1.0876
+    "oi": 0.400443,
+    "top_ls": 1.4246,
+    "taker_ls": 0.9344
    },
    "liq": null,
    "vp": {
-    "poc": 1.2507,
-    "val": 1.2016,
-    "vah": 1.2997,
-    "hvn_above": 1.2536,
-    "hvn_below": 1.2507,
+    "poc": 0.779757,
+    "val": 0.747877,
+    "vah": 0.790915,
+    "hvn_above": 0.763817,
+    "hvn_below": 0.743095,
     "window_h": 168,
     "note": "high-volume nodes = where price spent time, not where it must turn"
    },
    "playbook": {
-    "headline": "😴 Compressed — 4h window clears costs (5.2x) but vol is contracting. Patience beats forcing it.",
+    "headline": "⚡ High-risk — 4h ±1.17% (6.9x costs). Size DOWN, widen stops, or stay out.",
     "context": [
-     "top traders net long (2.48)",
+     "top traders net long (1.42)",
      "funding neutral",
-     "1h aggressor lean at 0th pctile of its 30d range"
+     "1h aggressor lean at 66th pctile of its 30d range"
     ],
     "timing": [
-     "this hour runs 0.60x the coin's average variance (quieter than normal)",
-     "busiest 14:00 UTC, deadest 06:00 UTC (2.24x spread)"
+     "this hour runs 1.01x the coin's average variance (busier than normal)",
+     "busiest 23:00 UTC, deadest 04:00 UTC (2.35x spread)"
     ],
     "risks": [],
     "cost_state": "OK"
    },
-   "verdict": "😴 Compressed — 4h ±0.89% clears costs (5.2x) but vol is contracting. Await expansion.\n🔁 74% of its moves are just BTC (beta 1.37); 26% is its own — trading it instead of BTC adds fees, not information."
+   "verdict": "⚡ High-risk regime — 4h ±1.17% (6.9x costs). Size DOWN, wider stops, or stay out.\n🔁 71% of its moves are just BTC (beta 0.79); 29% is its own — trading it instead of BTC adds fees, not information."
   },
   {
    "coin": "DOGE",
-   "price": 0.07554,
-   "chg": -0.119,
-   "plain": "DOGE is down 0.1% today. It's quiet right now — small moves, not much happening. Over the next 4h expect roughly a ±1.01% swing. That's about 5.9x the cost of getting in and out. Right now buyers are pushing harder. Note: about 71% of DOGE's moves are just BTC repeating.\n👉 Calm before a possible move. Patience beats forcing a trade.",
+   "price": 0.04592,
+   "chg": -0.39,
+   "plain": "DOGE is down 0.4% today. It's a wild/high-risk day — big swings likely. Over the next 4h expect roughly a ±1.23% swing. That's about 7.2x the cost of getting in and out. Right now buyers are pushing harder. Note: about 70% of DOGE's moves are just BTC repeating.\n👉 If you just hold, expect a bumpy ride; don't panic on a spike, and avoid big new bets into the chaos.",
    "vol": {
-    "move": 1.007065,
-    "lo": 0.074783,
-    "hi": 0.076305,
+    "move": 1.228472,
+    "lo": 0.045359,
+    "hi": 0.046488,
     "horizon": "4h",
-    "intraday": "4h",
-    "regime": "CALM",
-    "pctile": 4.725504,
+    "intraday": "1h",
+    "regime": "STORM",
+    "pctile": 76.580959,
     "anchored": true,
-    "expansion": "CONTRACTING",
+    "expansion": "STEADY",
     "conf": "MED",
-    "r2": 0.276284,
+    "r2": 0.252265,
     "r2_kind": "walk-forward OOS",
-    "season_now": 0.611117,
-    "season_peak_h": 14,
-    "season_trough_h": 6,
-    "season_ratio": 2.218166,
+    "season_now": 0.991008,
+    "season_peak_h": 22,
+    "season_trough_h": 11,
+    "season_ratio": 2.426332,
     "costs": [
      {
       "label": "30m",
-      "move": 0.321335,
-      "ratio": 1.890207,
+      "move": 0.340729,
+      "ratio": 2.004286,
       "state": "DEAD"
      },
      {
       "label": "1h",
-      "move": 0.471374,
-      "ratio": 2.772786,
-      "state": "DEAD"
+      "move": 0.535988,
+      "ratio": 3.15287,
+      "state": "THIN"
      },
      {
       "label": "4h",
-      "move": 1.007065,
-      "ratio": 5.923913,
+      "move": 1.228472,
+      "ratio": 7.226305,
       "state": "OK"
      },
      {
       "label": "24h",
-      "move": 2.78901,
-      "ratio": 16.405943,
+      "move": 3.636328,
+      "ratio": 21.390168,
       "state": "OK"
      }
     ]
    },
    "flow": {
     "1h": {
-     "pct": -17.055219,
-     "pctile": 24.803241
+     "pct": 11.825229,
+     "pctile": 81.944444
     },
     "4h": {
-     "pct": -14.008282,
-     "pctile": 24.039352
+     "pct": 11.765335,
+     "pctile": 92.083333
     },
     "24h": {
-     "pct": -11.764322,
-     "pctile": 23.981481
+     "pct": 3.64181,
+     "pctile": 88.69213
     }
    },
    "flow_meta": {
@@ -674,53 +672,53 @@
     "days": 69.4
    },
    "tape": {
-    "pct": 4.098985,
-    "window_s": 1657.274518,
+    "pct": 14.794981,
+    "window_s": 1844.300658,
     "venues": 3,
     "divergent": true
    },
    "vpin": {
-    "v": 0.133003,
-    "pctile": 46.252677
+    "v": 0.122218,
+    "pctile": 5.203816
    },
    "factor": {
-    "beta": 1.484672,
-    "r2": 0.712149,
-    "idio": 0.287853,
+    "beta": 0.929035,
+    "r2": 0.704122,
+    "idio": 0.295879,
     "specific": false
    },
    "deriv": {
-    "funding": 3.3e-05,
+    "funding": 0.0001,
     "fund_flag": "neutral",
-    "oi": 1.277358,
-    "top_ls": 3.1118,
-    "taker_ls": 0.8647
+    "oi": -4.370255,
+    "top_ls": 2.2865,
+    "taker_ls": 1.0862
    },
    "liq": null,
    "vp": {
-    "poc": 0.075634,
-    "val": 0.074891,
-    "vah": 0.078974,
-    "hvn_above": 0.075634,
-    "hvn_below": 0.075448,
+    "poc": 0.047798,
+    "val": 0.044903,
+    "vah": 0.048193,
+    "hvn_above": 0.045956,
+    "hvn_below": 0.045824,
     "window_h": 168,
     "note": "high-volume nodes = where price spent time, not where it must turn"
    },
    "playbook": {
-    "headline": "😴 Compressed — 4h window clears costs (5.9x) but vol is contracting. Patience beats forcing it.",
+    "headline": "⚡ High-risk — 4h ±1.23% (7.2x costs). Size DOWN, widen stops, or stay out.",
     "context": [
-     "top traders net long (3.11)",
+     "top traders net long (2.29)",
      "funding neutral",
-     "1h aggressor lean at 25th pctile of its 30d range"
+     "1h aggressor lean at 82th pctile of its 30d range"
     ],
     "timing": [
-     "this hour runs 0.61x the coin's average variance (quieter than normal)",
-     "busiest 14:00 UTC, deadest 06:00 UTC (2.22x spread)"
+     "this hour runs 0.99x the coin's average variance (quieter than normal)",
+     "busiest 22:00 UTC, deadest 11:00 UTC (2.43x spread)"
     ],
     "risks": [],
     "cost_state": "OK"
    },
-   "verdict": "😴 Compressed — 4h ±1.01% clears costs (5.9x) but vol is contracting. Await expansion.\n🔁 71% of its moves are just BTC (beta 1.48); 29% is its own — trading it instead of BTC adds fees, not information."
+   "verdict": "⚡ High-risk regime — 4h ±1.23% (7.2x costs). Size DOWN, wider stops, or stay out.\n🔁 70% of its moves are just BTC (beta 0.93); 30% is its own — trading it instead of BTC adds fees, not information."
   }
  ]
 }
